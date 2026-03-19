@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Youth-X</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Youth-X</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="turtle.html">Philosophy</a>
+<a href="about.html">About</a>
+
+<label class="toggle">
+<input type="checkbox" id="mode">
+<span class="slider"></span>
+</label>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>We Build Smart Nation</h1>
+
+<p>
+
+Youth-X helps students create realistic study timetables
+based on their true learning capacity.
+
+Study smarter. Stay consistent.
+
+</p>
+
+<a href="#tool" class="btn">Create Timetable</a>
+
+</section>
+
+<section class="how">
+
+<h2>How Youth-X Works</h2>
+
+<div class="steps">
+
+<div class="card">
+<h3>1</h3>
+<p>Enter your study capacity</p>
+</div>
+
+<div class="card">
+<h3>2</h3>
+<p>Add your subjects</p>
+</div>
+
+<div class="card">
+<h3>3</h3>
+<p>Generate your smart timetable</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="tool" class="tool">
+
+<h2>Create Your Timetable</h2>
+
+<input id="hours" type="number" placeholder="Study Hours">
+
+<input id="subjects" type="text" placeholder="Subjects (Math,Physics)">
+
+<select id="capacity">
+
+<option value="30">Low Focus</option>
+<option value="45">Medium Focus</option>
+<option value="60">High Focus</option>
+
+</select>
+
+<button onclick="generate()">Generate</button>
+
+<div id="result"></div>
+
+</section>
+
+<footer>
+
+<p>Youth-X © Smart Students Smart Nation</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
